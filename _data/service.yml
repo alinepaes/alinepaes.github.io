@@ -338,7 +338,7 @@ examination:
   - name: UFRJ
     count: 4
   - name: USP
-    count: 3
+    count: 4
   - name: UNICAMP
     count: 2
   - name: CEFET/RJ
@@ -358,7 +358,7 @@ examination:
   - name: UFRGS
     count: 1
   - name: UFSCar
-    count: 1
+    count: 2
   - name: UNIFOR
     count: 1
   - name: UnB
@@ -402,7 +402,7 @@ examination:
   - name: USP
     count: 9
   - name: UFRJ
-    count: 6
+    count: 7
   - name: CEFET/RJ
     count: 2
   - name: UFMG
