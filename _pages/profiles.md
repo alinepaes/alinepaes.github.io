@@ -146,17 +146,17 @@ profiles_undergrad:
  #     <p> <a href="https://github.com/Rodcvjoao"> Rodrigo Cavalcanti </a></p>
  #     <p> LLMs for Scoring Diplomatic Essays </p>
 
-  - image: luisa.jpeg
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <p> <a href="https://github.com/luisastellet"> Luisa Stellet </a> </p>
-      <p> Models for multilingual metaphor </p>
+ # - image: luisa.jpeg
+ #   image_circular: false # crops the image to make it circular
+ #   more_info: >
+ #     <p> <a href="https://github.com/luisastellet"> Luisa Stellet </a> </p>
+ #     <p> Models for multilingual metaphor </p>
 
-  - image: amandaz.jpeg
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <p> <a href="https://github.com/amandazirpolo"> Amanda Zirpolo </a> </p>
-      <p> Multilingual automated fact-checking</p>
+ # - image: amandaz.jpeg
+ #   image_circular: false # crops the image to make it circular
+ #   more_info: >
+ #     <p> <a href="https://github.com/amandazirpolo"> Amanda Zirpolo </a> </p>
+ #     <p> Multilingual automated fact-checking</p>
 
   - image: isabella.jpeg
     image_circular: false # crops the image to make it circular
@@ -170,11 +170,11 @@ profiles_undergrad:
       <p> <a href="https://github.com/isismeira">Isis Guimarães</a></p>
       <p> ESG Topics and Datasets </p>
 
-  - image: maju.jpeg
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <p> <a href="https://github.com/majugaliza">M. Julia Galiza </a></p>
-      <p> Women health Q&A </p>
+ # - image: maju.jpeg
+ #   image_circular: false # crops the image to make it circular
+ #   more_info: >
+ #     <p> <a href="https://github.com/majugaliza">M. Julia Galiza </a></p>
+ #     <p> Women health Q&A </p>
 
  # - image: male_student.jpg
  #   image_circular: false # crops the image to make it circular
