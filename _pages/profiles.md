@@ -88,11 +88,11 @@ profiles_dsc:
       <p> <a href="https://github.com/annieamorim"> Annie Amorin </a></p>
       <p> Model Merging and Workflows</p>
 
-  - image: scalercio.jpg
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <p> <a href="https://github.com/scalercio">Arthur Scalercio </a></p>
-      <p> Text Simplification </p>
+  # - image: scalercio.jpg
+  #  image_circular: false # crops the image to make it circular
+  #  more_info: >
+  #    <p> <a href="https://github.com/scalercio">Arthur Scalercio </a></p>
+  #    <p> Text Simplification </p>
           
   #- image: thais.png
   #  image_circular: false # crops the image to make it circular
@@ -164,11 +164,11 @@ profiles_undergrad:
       <p> <a href="https://www.linkedin.com/in/isabella-leite-42a60028b/"> Isabella Leite </a></p>
       <p> ESG Reports, metaphor resources </p>
 
-  - image: isis.jpeg
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <p> <a href="https://github.com/isismeira">Isis Guimarães</a></p>
-      <p> ESG Topics and Datasets </p>
+ # - image: isis.jpeg
+ #   image_circular: false # crops the image to make it circular
+ #   more_info: >
+ #     <p> <a href="https://github.com/isismeira">Isis Guimarães</a></p>
+ #     <p> ESG Topics and Datasets </p>
 
  # - image: maju.jpeg
  #   image_circular: false # crops the image to make it circular
@@ -199,8 +199,8 @@ profiles_undergrad:
 
 
 alumni_dsc:
-
-- Thais Luca Marques de Almeida - Similarity-Based Source Selection For Transfer Learning In Symbolic And Neural Relational Representations - 2026
+- Arthur Mariano Rocha Azevedo Scalercio - Automatic Text Simplification in Portuguese: From Sentence-Level Models to Document-Level Simplification Resources - 2026
+- Thais Luca Marques de Almeida - <a href="https://pesc.coppe.ufrj.br/uploadfile/publicacao/Tese_Thais_Luca_Marques_de_Almeida2.pdf"> "Similarity-Based Source Selection For Transfer Learning In Symbolic And Neural Relational Representations" </a> - 2026
 - 'Vítor Nascimento Lourenço - <a href="https://www.ic.uff.br/wp-content/tesesedissertacoes/frontend-tesesdissertacoes/download.php?id=1331.pdf&tipo=trabalho"> "Towards Trustworthy and Explainable Automated Fact-Checking: from Multimodal Classification to Knowledge-Grounded Reasoning" </a> - 2026'
 - Sidney Araújo Melo — <a href="https://www.ic.uff.br/wp-content/tesesedissertacoes/frontend-tesesdissertacoes/download.php?id=1227.pdf&tipo=trabalho"> Graph Representation Learning for Game Provenance </a> — 2024
 - Claudio Vasconcelos Ribeiro — <a href="https://www.ic.uff.br/wp-content/tesesedissertacoes/frontend-tesesdissertacoes/download.php?id=1177.pdf&tipo=trabalho"> A Collaborative Analysis of Anomalous Trajectories of Vessels Based on Clustering Algorithms </a> — 2024
